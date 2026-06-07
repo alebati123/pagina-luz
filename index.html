@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Valenciano de Rosario | ¡Sumate a nuestra comunidad!</title>
+    <!-- Meta tags SEO -->
+    <meta name="description" content="Sitio oficial del Centro Valenciano de Rosario. Preservando la cultura, tradiciones, danza, música, idioma y la gastronomía valenciana en Rosario, Argentina. ¡Asociate hoy!">
+    <meta name="keywords" content="Centro Valenciano, Rosario, Valencia, Fallas, Paella, Micalet, Voces Levantinas, colectividades, cultura valenciana">
+    <meta name="author" content="Centro Valenciano de Rosario">
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Iconos FontAwesome para Redes y Formulario -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABECERA & NAVBAR -->
+    <header id="main-header" class="header-glass">
+        <div class="header-container">
+            <a href="#hero" class="logo" id="logo-link">
+                <!-- SVG Logo: Reinterpretación geométrica de cerámica valenciana -->
+                <svg class="logo-svg" viewBox="0 0 100 100" width="45" height="45">
+                    <g transform="translate(50, 50) rotate(-45)">
+                        <!-- Pétalo Superior (Danza - Aqua) -->
+                        <path d="M 0 0 Q -15 -22.5, 0 -45 Q 15 -22.5, 0 0" fill="#00A896" />
+                        <!-- Pétalo Derecho (Música - Amarillo) -->
+                        <path d="M 0 0 Q 22.5 -15, 45 0 Q 22.5 15, 0 0" fill="#FFB81C" />
+                        <!-- Pétalo Inferior (Gastronomía - Naranja) -->
+                        <path d="M 0 0 Q 15 22.5, 0 45 Q -15 22.5, 0 0" fill="#FF6B35" />
+                        <!-- Pétalo Izquierdo (Idioma - Rojo) -->
+                        <path d="M 0 0 Q -22.5 15, -45 0 Q -22.5 -15, 0 0" fill="#D81E06" />
+                        <!-- Centro del logotipo -->
+                        <circle cx="0" cy="0" r="8" fill="#FAF8F5" stroke="#121C2B" stroke-width="1.5" />
+                    </g>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">Centro Valenciano</span>
+                    <span class="logo-subtitle">de Rosario</span>
+                </div>
+            </a>
+
+            <!-- Botón menú móvil -->
+            <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Menú de navegación -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Inicio</a></li>
+                    <li><a href="#quienes-somos" class="nav-link">Quiénes Somos</a></li>
+                    <li><a href="#historia" class="nav-link">Historia</a></li>
+                    <li><a href="#actividades" class="nav-link">Actividades</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    <li><button class="btn btn-primary btn-header open-modal-btn">Asociate</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO (INICIO) -->
+    <section id="hero" class="hero-section">
+        <!-- Fondo geométrico decorativo -->
+        <div class="hero-pattern-bg"></div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-tag">Tradición y Juventud</div>
+                <h1 class="hero-title">¡SUMATE A NUESTRA COMUNIDAD!</h1>
+                <p class="hero-subtitle">Cultura, tradición y amistad para disfrutar y compartir.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg open-modal-btn">Asociate</button>
+                    <a href="#quienes-somos" class="btn btn-secondary btn-lg">Conocé más</a>
+                </div>
+            </div>
+            
+            <div class="hero-illustration">
+                <!-- Ilustración principal inspirada en la identidad visual -->
+                <svg class="hero-svg-graphic" viewBox="0 0 500 500" width="100%" height="100%">
+                    <!-- Círculo de sol/fondo -->
+                    <circle cx="250" cy="220" r="160" fill="rgba(255, 184, 28, 0.15)" />
+                    
+                    <!-- Tramas circulares y ornamentales de cerámica (motivos geométricos) -->
+                    <g opacity="0.25">
+                        <circle cx="250" cy="220" r="140" fill="none" stroke="#FFB81C" stroke-width="1.5" stroke-dasharray="5 5" />
+                        <circle cx="250" cy="220" r="120" fill="none" stroke="#FF6B35" stroke-width="2" />
+                    </g>
+
+                    <!-- Gajos de Naranjas en la parte superior izquierda -->
+                    <g transform="translate(140, 100)" class="animated-orange">
+                        <!-- Naranja 1 -->
+                        <circle cx="0" cy="0" r="35" fill="none" stroke="#FF6B35" stroke-width="5"/>
+                        <circle cx="0" cy="0" r="30" fill="#FAF8F5" />
+                        <path d="M 0 -30 L 0 30 M -30 0 L 30 0 M -21 -21 L 21 21 M -21 21 L 21 -21" stroke="#FF6B35" stroke-width="3" />
+                        <!-- Gajos rellenos de naranja -->
+                        <path d="M 0 0 L 0 -25 A 25 25 0 0 1 17 -17 Z" fill="#FF8C42" />
+                        <path d="M 0 0 L -17 17 A 25 25 0 0 1 -25 0 Z" fill="#FF8C42" />
+                        <path d="M 0 0 L 17 17 A 25 25 0 0 1 0 25 Z" fill="#FF8C42" />
+                    </g>
+                    <g transform="translate(80, 160)" class="animated-orange-slow" opacity="0.8">
+                        <!-- Naranja 2 (más chica y rotada) -->
+                        <circle cx="0" cy="0" r="25" fill="none" stroke="#FFB81C" stroke-width="4"/>
+                        <circle cx="0" cy="0" r="21" fill="#FAF8F5" />
+                        <path d="M 0 -21 L 0 21 M -21 0 L 21 0 M -15 -15 L 15 15 M -15 15 L 15 -15" stroke="#FFB81C" stroke-width="2.5" />
+                        <path d="M 0 0 L 15 -15 A 15 15 0 0 1 21 0 Z" fill="#FFC72C" />
+                        <path d="M 0 0 L -15 15 A 15 15 0 0 1 -21 0 Z" fill="#FFC72C" />
+                    </g>
+
+                    <!-- Bandera de Valencia estilizada en franjas flotantes -->
+                    <g transform="translate(360, 40)" class="flag-lines" opacity="0.85">
+                        <!-- Franja azul -->
+                        <rect x="0" y="0" width="18" height="100" fill="#00509D" rx="4" />
+                        <!-- Franjas rojas y amarillas -->
+                        <rect x="23" y="0" width="10" height="100" fill="#D81E06" rx="2" />
+                        <rect x="37" y="10" width="10" height="80" fill="#FFB81C" rx="2" />
+                        <rect x="51" y="0" width="10" height="100" fill="#D81E06" rx="2" />
+                        <rect x="65" y="15" width="10" height="70" fill="#FFB81C" rx="2" />
+                        <rect x="79" y="0" width="10" height="100" fill="#D81E06" rx="2" />
+                    </g>
+
+                    <!-- Olas azules en el fondo del hero (Mar Mediterráneo y río Paraná de fondo) -->
+                    <g class="animated-waves">
+                        <!-- Ola 1 (Detrás) -->
+                        <path d="M 50 360 Q 150 320, 250 360 T 450 360 L 450 430 L 50 430 Z" fill="rgba(0, 80, 157, 0.4)" />
+                        <!-- Ola 2 (Medio) -->
+                        <path d="M 20 380 Q 130 350, 240 380 T 460 380 L 460 450 L 20 450 Z" fill="rgba(0, 168, 150, 0.6)" />
+                        <!-- Ola 3 (Frente) -->
+                        <path d="M 0 400 Q 120 370, 240 400 T 480 400 L 480 470 L 0 470 Z" fill="rgba(18, 28, 43, 0.95)" />
+                    </g>
+
+                    <!-- El Murciélago Valenciano (Símbolo de protección) flotando y volando -->
+                    <g class="animated-bat" transform="translate(250, 240)">
+                        <!-- Silueta elegante y geométrica del murciélago -->
+                        <path d="M 0,-8 L 4,-18 L 8,-10 C 30,-20 60,-22 90,-10 C 85,5 80,15 85,30 C 65,18 45,18 35,26 C 25,12 12,10 0,18 C -12,10 -25,12 -35,26 C -45,18 -65,18 -85,30 C -80,15 -85,5 -90,-10 C -60,-22 -30,-20 -8,-10 L -4,-18 Z" 
+                              fill="#121C2B" />
+                    </g>
+                    
+                    <!-- Motivo geométrico de 4 pétalos flotante (molinito rotado diagonalmente) -->
+                    <g transform="translate(410, 310) rotate(-45) scale(0.6)" class="animated-flower-float" opacity="0.9">
+                        <g>
+                            <path d="M 0 0 Q -15 -22.5, 0 -45 Q 15 -22.5, 0 0" fill="#00A896" />
+                            <path d="M 0 0 Q 22.5 -15, 45 0 Q 22.5 15, 0 0" fill="#FFB81C" />
+                            <path d="M 0 0 Q 15 22.5, 0 45 Q -15 22.5, 0 0" fill="#FF6B35" />
+                            <path d="M 0 0 Q -22.5 15, -45 0 Q -22.5 -15, 0 0" fill="#D81E06" />
+                            <circle cx="0" cy="0" r="6" fill="#FAF8F5" />
+                        </g>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        
+        <!-- Separador de onda en SVG para conectar con la siguiente sección -->
+        <div class="wave-separator">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,32L60,42.7C120,53,240,75,360,74.7C480,75,600,53,720,42.7C840,32,960,32,1080,42.7C1200,53,1320,75,1380,85.3L1440,96L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="#FAF8F5"></path>
+            </svg>
+        </div>
+    </section>
+
+    <main>
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="section-padding">
+            <div class="container grid-2">
+                <div class="content-left reveal-on-scroll">
+                    <div class="section-tag">Conocenos</div>
+                    <h2 class="section-title">Quiénes Somos</h2>
+                    <p class="section-text">
+                        Somos una asociación civil sin fines de lucro ubicada en el distrito centro de la ciudad de Rosario, en la calle Martín Rodríguez 835. 
+                    </p>
+                    <p class="section-text text-highlight">
+                        Nuestro principal objetivo es congregar a los inmigrantes valencianos y sus descendientes para preservar y difundir la cultura, la lengua y las tradiciones valencianas.
+                    </p>
+                    <div class="location-badge">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Martín Rodríguez 835, Rosario, Santa Fe</span>
+                    </div>
+                </div>
+                
+                <div class="content-right flex-center reveal-on-scroll">
+                    <!-- Diagrama Interactivo de los 4 Pilares Culturales -->
+                    <div class="pillars-diagram-container">
+                        <h3 class="diagram-title text-center">Nuestros 4 Pilares Culturales</h3>
+                        <p class="diagram-subtitle text-center">Haz clic o pasa el mouse sobre cada pétalo para descubrir más</p>
+                        
+                        <div class="interactive-diagram-wrapper">
+                            <svg class="interactive-pillars-svg" viewBox="0 0 300 300" width="100%" height="100%">
+                                <g transform="translate(150, 150)">
+                                    <!-- Pétalos orientados diagonalmente (molinito con puntas) -->
+                                    <!-- Pétalo superior-izquierdo: DANZA (Teal) -->
+                                    <g class="pillar-petal" id="petal-danza" data-pillar="danza" transform="rotate(-45)">
+                                        <path d="M 0 0 Q -35 -55, 0 -110 Q 35 -55, 0 0" fill="#00A896" class="petal-path" />
+                                    </g>
+                                    
+                                    <!-- Pétalo superior-derecho: GASTRONOMÍA (Amarillo) -->
+                                    <g class="pillar-petal" id="petal-gastronomia" data-pillar="gastronomia" transform="rotate(45)">
+                                        <path d="M 0 0 Q -35 -55, 0 -110 Q 35 -55, 0 0" fill="#FFB81C" class="petal-path" />
+                                    </g>
+                                    
+                                    <!-- Pétalo inferior-derecho: IDIOMA (Naranja) -->
+                                    <g class="pillar-petal" id="petal-idioma" data-pillar="idioma" transform="rotate(135)">
+                                        <path d="M 0 0 Q -35 -55, 0 -110 Q 35 -55, 0 0" fill="#FF6B35" class="petal-path" />
+                                    </g>
+                                    
+                                    <!-- Pétalo inferior-izquierdo: MÚSICA (Rojo) -->
+                                    <g class="pillar-petal" id="petal-musica" data-pillar="musica" transform="rotate(225)">
+                                        <path d="M 0 0 Q -35 -55, 0 -110 Q 35 -55, 0 0" fill="#D81E06" class="petal-path" />
+                                    </g>
+                                    
+                                    <!-- Centro del diagrama -->
+                                    <circle cx="0" cy="0" r="18" fill="#FAF8F5" stroke="#121C2B" stroke-width="3" />
+                                    <circle cx="0" cy="0" r="10" fill="#FFB81C" />
+
+                                    <!-- Etiquetas horizontales exteriores con conectores (línea de música corregida) -->
+                                    <text x="-95" y="-70" class="diagram-label" fill="#121C2B" text-anchor="end" font-weight="700" font-size="11">DANZA</text>
+                                    <line x1="-90" y1="-70" x2="-60" y2="-60" stroke="#00A896" stroke-width="1.5" stroke-dasharray="2 2" />
+
+                                    <text x="95" y="-70" class="diagram-label" fill="#121C2B" text-anchor="start" font-weight="700" font-size="11">GASTRONOMÍA</text>
+                                    <line x1="90" y1="-70" x2="60" y2="-60" stroke="#FFB81C" stroke-width="1.5" stroke-dasharray="2 2" />
+
+                                    <text x="95" y="75" class="diagram-label" fill="#121C2B" text-anchor="start" font-weight="700" font-size="11">IDIOMA</text>
+                                    <line x1="90" y1="75" x2="60" y2="60" stroke="#FF6B35" stroke-width="1.5" stroke-dasharray="2 2" />
+
+                                    <text x="-95" y="75" class="diagram-label" fill="#121C2B" text-anchor="end" font-weight="700" font-size="11">MÚSICA</text>
+                                    <line x1="-90" y1="75" x2="-60" y2="60" stroke="#D81E06" stroke-width="1.5" stroke-dasharray="2 2" />
+                                </g>
+                            </svg>
+                        </div>
+                        
+                        <!-- Panel de información dinámica del diagrama -->
+                        <div class="pillar-info-panel" id="pillar-info-panel">
+                            <h4 class="pillar-info-title" id="pillar-title">Cultura Valenciana</h4>
+                            <p class="pillar-info-desc" id="pillar-desc">Preservando y difundiendo nuestras raíces a través de la Danza, la Música, la Gastronomía y el Idioma. Seleccioná un pétalo para conocer más sobre cada área.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NUESTRA HISTORIA -->
+        <section id="historia" class="section-padding bg-warm">
+            <div class="container">
+                <div class="text-center reveal-on-scroll">
+                    <div class="section-tag">Nuestras Raíces</div>
+                    <h2 class="section-title">Nuestra Historia</h2>
+                    <p class="section-lead max-w-600">Un recorrido por el camino que construimos con esfuerzo, pasión y hermandad desde 1991.</p>
+                </div>
+                
+                <!-- Timeline interactivo -->
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Hito 1: 1991 -->
+                    <div class="timeline-item reveal-on-scroll">
+                        <div class="timeline-node">1991</div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">14 de Julio de 1991</span>
+                            <h3 class="timeline-card-title">El Comienzo</h3>
+                            <p class="timeline-card-text">
+                                Nuestra historia comenzó gracias a una gran convocatoria realizada por Juan Meseguer a través de Canal 5. Inmigrantes y descendientes respondieron con entusiasmo a este llamado fundacional.
+                            </p>
+                            <p class="timeline-card-text">
+                                Los primeros encuentros y asambleas se realizaban en casas particulares y bibliotecas populares de Rosario, tejiendo los primeros lazos de amistad.
+                            </p>
+                            <div class="timeline-decor icon-red"><i class="fa-solid fa-bullhorn"></i></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hito 2: 2009 -->
+                    <div class="timeline-item timeline-item-right reveal-on-scroll">
+                        <div class="timeline-node node-orange">2009</div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Año 2009</span>
+                            <h3 class="timeline-card-title">La Casona Propia</h3>
+                            <p class="timeline-card-text">
+                                Tras años de incansable crecimiento y actividades itinerantes, logramos un hito fundamental para la institución: la adquisición de nuestra casona actual en Martín Rodríguez 835.
+                            </p>
+                            <p class="timeline-card-text">
+                                Esta sede propia se convirtió en el punto de encuentro definitivo para el desarrollo de talleres, comidas y el guardado de nuestra valiosa biblioteca cultural.
+                            </p>
+                            <div class="timeline-decor icon-orange"><i class="fa-solid fa-house-chimney"></i></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hito 3: Presente -->
+                    <div class="timeline-item reveal-on-scroll">
+                        <div class="timeline-node node-teal">Hoy</div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Actualidad</span>
+                            <h3 class="timeline-card-title">Un Faro Cultural</h3>
+                            <p class="timeline-card-text">
+                                Hoy seguimos siendo un faro cultural activo en el centro rosarino, transmitiendo el orgullo por las raíces valencianas a las nuevas generaciones de la ciudad.
+                            </p>
+                            <p class="timeline-card-text">
+                                Sumamos constantemente nuevas propuestas dinámicas y tecnológicas para mantenernos conectados con el público joven, integrando las nuevas narrativas al valioso patrimonio histórico.
+                            </p>
+                            <div class="timeline-decor icon-teal"><i class="fa-solid fa-lighthouse"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN ACTIVIDADES -->
+        <section id="actividades" class="section-padding">
+            <div class="container">
+                <div class="text-center reveal-on-scroll">
+                    <div class="section-tag">¿Qué Hacemos?</div>
+                    <h2 class="section-title">Actividades del Centro</h2>
+                    <p class="section-lead max-w-600">Viví la experiencia valenciana a través de nuestras propuestas artísticas, educativas, tradicionales y gastronómicas.</p>
+                </div>
+                
+                <!-- Grilla de Tarjetas (Cards) de Actividades -->
+                <div class="activities-grid">
+                    
+                    <!-- Tarjeta 1: Danzas y Música -->
+                    <div class="activity-card reveal-on-scroll border-teal">
+                        <div class="card-image-bg bg-gradient-teal">
+                            <div class="card-icon"><i class="fa-solid fa-guitar"></i></div>
+                            <span class="card-badge badge-teal">Arte y Ritmo</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Danzas y Música</h3>
+                            <p class="card-text">
+                                Contamos con el prestigioso grupo de danzas típicas 'Cuerpo de Baile Micalet' y el talentoso conjunto coral 'Coro Voces Levantinas'. 
+                            </p>
+                            <p class="card-text">
+                                Ensayamos semanalmente ritmos tradicionales de la Comunidad Valenciana, llevando nuestro arte a diversos escenarios de la región.
+                            </p>
+                            <button class="card-action-btn color-teal learn-more-activity" data-activity="danza">
+                                Ver horarios y días <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 2: Cultura e Idioma -->
+                    <div class="activity-card reveal-on-scroll border-red">
+                        <div class="card-image-bg bg-gradient-red">
+                            <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+                            <span class="card-badge badge-red">Lengua</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Cultura e Idioma</h3>
+                            <p class="card-text">
+                                Mantenemos vivas nuestras raíces lingüísticas ofreciendo talleres interactivos de habla valenciana y literatura en nuestra especializada biblioteca institucional.
+                            </p>
+                            <p class="card-text">
+                                Contamos con material bibliográfico único en Rosario sobre geografía, historia y poesía de la Comunidad Valenciana.
+                            </p>
+                            <button class="card-action-btn color-red learn-more-activity" data-activity="cultura">
+                                Ver talleres <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 3: Gastronomía y Eventos -->
+                    <div class="activity-card reveal-on-scroll border-orange">
+                        <div class="card-image-bg bg-gradient-orange">
+                            <div class="card-icon"><i class="fa-solid fa-utensils"></i></div>
+                            <span class="card-badge badge-orange">Sabores</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Gastronomía y Eventos</h3>
+                            <p class="card-text">
+                                Organizamos tradicionales almuerzos y cenas donde degustamos la típica paella valenciana, además de participar ininterrumpidamente en la Fiesta Nacional de Colectividades de Rosario.
+                            </p>
+                            <p class="card-text">
+                                Aprendé los secretos de la gastronomía mediterránea en nuestras clásicas clases abiertas de paella gigante para socios y amigos.
+                            </p>
+                            <button class="card-action-btn color-orange learn-more-activity" data-activity="gastronomia">
+                                Próximos eventos <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 4: Tradiciones -->
+                    <div class="activity-card reveal-on-scroll border-yellow">
+                        <div class="card-image-bg bg-gradient-yellow">
+                            <div class="card-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                            <span class="card-badge badge-yellow">Identidad</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Tradiciones</h3>
+                            <p class="card-text">
+                                Veneramos anualmente a la Virgen de los Desamparados con misa y ofrenda floral, y mantenemos encendido el fuego de festividades emblemáticas como Las Fallas.
+                            </p>
+                            <p class="card-text">
+                                Construimos e incineramos monumentos falleros y realizamos la típica "Cremà" en Rosario recreando el folklore y la magia de Valencia.
+                            </p>
+                            <button class="card-action-btn color-yellow learn-more-activity" data-activity="tradiciones">
+                                Conocer festividades <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CRONOGRAMA DE IMPLEMENTACIÓN -->
+        <section id="cronograma" class="section-padding bg-warm">
+            <div class="container">
+                <div class="text-center reveal-on-scroll">
+
+                    <h2 class="section-title">¡Mantené vivo el legado!</h2>
+                    <p class="section-lead max-w-600">  Invitamos a los jóvenes, descendientes y a toda la comunidad de Rosario en general a formar parte de nuestra organización. No necesitás tener raíces valencianas directas, solo ganas de compartir, aprender y divertirte.
+                    </p>
+                </div>
+                
+                <div class="cronograma-grid">
+                    <!-- Tarjeta: Largo Plazo (Única tarjeta destacada) -->
+                    <div class="cronograma-card reveal-on-scroll">
+                        <div class="cronograma-header">
+                            <div class="cronograma-icon icon-red"><i class="fa-solid fa-users-gear"></i></div>
+                        </div>
+                        <h3 class="cronograma-card-title">Subcomisión de Jóvenes</h3>
+                        <p class="cronograma-card-text">
+                            Creación formal de una subcomisión de jóvenes con poder de decisión real dentro de la estructura administrativa del Centro, garantizando el relevo generacional y la innovación continua.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO Y COMUNIDAD -->
+        <section id="contacto" class="section-padding bg-dark text-white relative">
+            <!-- Separador de ondas superior -->
+            <div class="wave-separator-top">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path d="M0,64L48,58.7C96,53,192,43,288,53.3C384,64,480,96,576,106.7C672,117,768,107,864,90.7C960,75,1056,53,1152,48C1248,43,1344,53,1392,58.7L1440,64L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z" fill="#FAF8F5"></path>
+                </svg>
+            </div>
+
+            <div class="container grid-2 contact-grid">
+                <!-- Info de Comunidad y Contacto -->
+                <div class="contact-info reveal-on-scroll">
+                    <div class="section-tag tag-light">Comunidad</div>
+                    <h2 class="section-title text-white"></h2>
+                    <p class="contact-lead text-cream">
+                      
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon-wrapper"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div>
+                                <h4>Nuestra Casa</h4>
+                                <p>Martín Rodríguez 835, Rosario, SF (Sede Oficial)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-icon-wrapper"><i class="fa-solid fa-paper-plane"></i></div>
+                            <div>
+                                <h4>Escríbenos</h4>
+                                <p>contacto@centrovalencianorosario.org.ar</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-icon-wrapper"><i class="fa-brands fa-instagram"></i></div>
+                            <div>
+                                <h4>Redes Sociales</h4>
+                                <p><a href="https://instagram.com/centrovalenciano.ros" target="_blank" class="social-link-inline">@centrovalenciano.ros</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enlaces Redes Sociales Estilizados -->
+                    <div class="social-links-container">
+                        <a href="https://instagram.com/centrovalenciano.ros" target="_blank" class="social-btn instagram" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-btn facebook" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-btn whatsapp" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulario de Contacto Moderno -->
+                <div class="contact-form-container reveal-on-scroll">
+                    <div class="form-card">
+                        <h3>Envianos tu Consulta</h3>
+                        <p>Completa el formulario y te responderemos a la brevedad.</p>
+                        
+                        <form id="contact-form" class="modern-form">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">Nombre Completo</label>
+                                <span class="input-focus-bar"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">Correo Electrónico</label>
+                                <span class="input-focus-bar"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="tel" id="form-phone" placeholder=" ">
+                                <label for="form-phone">Teléfono / Celular (Opcional)</label>
+                                <span class="input-focus-bar"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <select id="form-interest" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="asociarse">Quiero Asociarme</option>
+                                    <option value="talleres">Talleres y Clases</option>
+                                    <option value="eventos">Eventos y Gastronomía</option>
+                                    <option value="consulta">Consulta General</option>
+                                </select>
+                                <label for="form-interest" class="select-label">¿Qué te interesa?</label>
+                                <span class="input-focus-bar"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="form-message" rows="4" required placeholder=" "></textarea>
+                                <label for="form-message">Tu Mensaje</label>
+                                <span class="input-focus-bar"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full-width">
+                                <span>Enviar Mensaje</span>
+                                <i class="fa-solid fa-paper-plane btn-icon-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mapa Embebido de Google Maps Estilizado -->
+            <div class="map-container container reveal-on-scroll">
+                <h3 class="text-center text-white mb-4">¿Cómo llegar?</h3>
+                <div class="map-wrapper">
+                    <!-- Google Maps Iframe para Martín Rodríguez 835, Rosario -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3348.0772719602497!2d-60.6548777!3d-32.94901929999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b7ab18c464e8b3%3A0xe67f91754020a1c1!2sMart%C3%ADn%20Rodr%C3%ADguez%20835%2C%20S2000%20Rosario%2C%20Santa%20Fe!5e0!3m2!1ses-419!2sar!4v1687000000000!5m2!1ses-419!2sar" 
+                            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo logo-light">
+                    <!-- Logo blanco -->
+                    <svg viewBox="0 0 100 100" width="35" height="35">
+                        <g transform="translate(50, 50) rotate(-45)">
+                            <path d="M 0 0 Q -15 -22.5, 0 -45 Q 15 -22.5, 0 0" fill="#00A896" />
+                            <path d="M 0 0 Q 22.5 -15, 45 0 Q 22.5 15, 0 0" fill="#FFB81C" />
+                            <path d="M 0 0 Q 15 22.5, 0 45 Q -15 22.5, 0 0" fill="#FF6B35" />
+                            <path d="M 0 0 Q -22.5 15, -45 0 Q -22.5 -15, 0 0" fill="#D81E06" />
+                            <circle cx="0" cy="0" r="8" fill="#121C2B" stroke="#FAF8F5" stroke-width="1.5" />
+                        </g>
+                    </svg>
+                    <div class="logo-text">
+                        <span class="logo-title text-white">Centro Valenciano</span>
+                        <span class="logo-subtitle text-cream">Rosario</span>
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    Trabajando desde 1991 para mantener vivo el lazo que une a Valencia con Rosario, a través del arte, el folklore, el aprendizaje y la camaradería.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Accesos Rápidos</h4>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                    <li><a href="#historia">Nuestra Historia</a></li>
+                    <li><a href="#actividades">Actividades</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Boletín Mensual</h4>
+                <p>Recibí información sobre nuestras paellas, talleres e invitaciones a festejos.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" aria-label="Suscribirse"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Centro Valenciano de Rosario. Todos los derechos reservados.</p>
+                <p class="footer-credits">Preservando el patrimonio cultural valenciano</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE INSCRIPCIÓN / ASOCIARSE (PREMIUM STEP FORM) -->
+    <div class="modal-overlay" id="association-modal">
+        <div class="modal-container">
+            <button class="modal-close-btn" id="modal-close" aria-label="Cerrar ventana">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="modal-header">
+                <h3>Asociate al Centro Valenciano</h3>
+                <p>Formá parte de nuestra familia y disfrutá de beneficios exclusivos en talleres, cenas y eventos.</p>
+            </div>
+            
+            <!-- Indicador de Pasos del Formulario -->
+            <div class="step-indicator">
+                <div class="step step-active" data-step="1">
+                    <div class="step-num">1</div>
+                    <div class="step-name">Datos</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="2">
+                    <div class="step-num">2</div>
+                    <div class="step-name">Intereses</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" data-step="3">
+                    <div class="step-num">3</div>
+                    <div class="step-name">Finalizar</div>
+                </div>
+            </div>
+
+            <form id="association-form" class="modal-form">
+                <!-- PASO 1: DATOS PERSONALES -->
+                <div class="form-step step-pane-active" data-step-pane="1">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <input type="text" id="assoc-name" required placeholder=" ">
+                            <label for="assoc-name">Nombre y Apellido</label>
+                            <span class="input-focus-bar"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="assoc-email" required placeholder=" ">
+                            <label for="assoc-email">Correo Electrónico</label>
+                            <span class="input-focus-bar"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="assoc-phone" required placeholder=" ">
+                            <label for="assoc-phone">Teléfono celular</label>
+                            <span class="input-focus-bar"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" id="assoc-birthdate" required placeholder=" ">
+                            <label for="assoc-birthdate" class="date-label">Fecha de Nacimiento</label>
+                            <span class="input-focus-bar"></span>
+                        </div>
+                    </div>
+                    <div class="form-step-actions">
+                        <button type="button" class="btn btn-primary next-step-btn">
+                            <span>Siguiente</span> <i class="fa-solid fa-arrow-right btn-icon-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PASO 2: INTERESES -->
+                <div class="form-step" data-step-pane="2">
+                    <h4>¿En qué áreas te gustaría participar?</h4>
+                    <p class="mb-4 text-muted">Seleccioná una o más opciones para recibir información especializada.</p>
+                    
+                    <div class="interests-grid">
+                        <!-- Danza y Música -->
+                        <label class="interest-checkbox-card">
+                            <input type="checkbox" name="interests" value="danza-musica">
+                            <div class="checkbox-card-content">
+                                <div class="checkbox-icon icon-teal"><i class="fa-solid fa-music"></i></div>
+                                <h5>Danza y Música</h5>
+                                <p>Cuerpo de Baile Micalet y Coro Voces Levantinas.</p>
+                            </div>
+                        </label>
+                        
+                        <!-- Cultura e Idioma -->
+                        <label class="interest-checkbox-card">
+                            <input type="checkbox" name="interests" value="cultura-idioma">
+                            <div class="checkbox-card-content">
+                                <div class="checkbox-icon icon-red"><i class="fa-solid fa-book"></i></div>
+                                <h5>Cultura e Idioma</h5>
+                                <p>Talleres de valenciano, biblioteca y literatura.</p>
+                            </div>
+                        </label>
+                        
+                        <!-- Gastronomía -->
+                        <label class="interest-checkbox-card">
+                            <input type="checkbox" name="interests" value="gastronomia">
+                            <div class="checkbox-card-content">
+                                <div class="checkbox-icon icon-orange"><i class="fa-solid fa-kitchen-set"></i></div>
+                                <h5>Gastronomía</h5>
+                                <p>Tradicionales almuerzos, paellas y talleres de cocina.</p>
+                            </div>
+                        </label>
+                        
+                        <!-- Juventud y Fallas -->
+                        <label class="interest-checkbox-card">
+                            <input type="checkbox" name="interests" value="tradiciones-juventud">
+                            <div class="checkbox-card-content">
+                                <div class="checkbox-icon icon-yellow"><i class="fa-solid fa-fire"></i></div>
+                                <h5>Tradiciones y Fallas</h5>
+                                <p>Actividades festivas, construcción de monumentos y juventud.</p>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <div class="form-step-actions justify-between">
+                        <button type="button" class="btn btn-secondary prev-step-btn">
+                            <i class="fa-solid fa-arrow-left btn-icon-left"></i> <span>Atrás</span>
+                        </button>
+                        <button type="button" class="btn btn-primary next-step-btn">
+                            <span>Siguiente</span> <i class="fa-solid fa-arrow-right btn-icon-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PASO 3: CONFIRMACIÓN -->
+                <div class="form-step" data-step-pane="3">
+                    <div class="text-center py-4">
+                        <div class="confirm-icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+                        <h4>¡Todo listo para asociarte!</h4>
+                        <p class="max-w-400 mx-auto text-muted mb-4">
+                            Al hacer clic en enviar, registraremos tu postulación de membresía. Nos pondremos en contacto con vos para finalizar el alta formal y entregarte tu credencial digital.
+                        </p>
+                        <label class="confirm-terms-label">
+                            <input type="checkbox" required id="accept-terms">
+                            <span>Acepto participar activamente del sostenimiento cultural del Centro Valenciano.</span>
+                        </label>
+                    </div>
+                    
+                    <div class="form-step-actions justify-between">
+                        <button type="button" class="btn btn-secondary prev-step-btn">
+                            <i class="fa-solid fa-arrow-left btn-icon-left"></i> <span>Atrás</span>
+                        </button>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Enviar Solicitud</span> <i class="fa-solid fa-circle-check btn-icon-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL DETALLES DE ACTIVIDADES -->
+    <div class="modal-overlay" id="activity-detail-modal">
+        <div class="modal-container modal-medium">
+            <button class="modal-close-btn" id="activity-modal-close" aria-label="Cerrar ventana">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-header" id="activity-detail-header">
+                <!-- Inyectado dinámicamente con JS -->
+                <h3>Detalles de Actividad</h3>
+            </div>
+            <div class="modal-body" id="activity-detail-body">
+                <!-- Inyectado dinámicamente con JS -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary open-modal-btn" id="activity-modal-cta-btn">Quiero participar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATIONS (TOASTER DE RESPUESTA) -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
