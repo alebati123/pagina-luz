@@ -22,6 +22,15 @@
 </head>
 <body>
 
+    <!-- BANNER DE PROMOCIONES Y DESCUENTOS -->
+    <div class="promo-banner" id="promo-banner">
+        <div class="promo-banner-container">
+            <span class="promo-banner-tag"><i class="fa-solid fa-percent"></i> Promociones</span>
+            <span class="promo-banner-text">Sumate y conocé nuestras promociones y descuentos especiales.</span>
+            <a href="#actividades" class="promo-banner-btn">Ver Actividades <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+
     <!-- CABECERA & NAVBAR -->
     <header id="main-header" class="header-glass">
         <div class="header-container">
@@ -173,7 +182,7 @@
                     <div class="section-tag">Conocenos</div>
                     <h2 class="section-title">Quiénes Somos</h2>
                     <p class="section-text">
-                        Somos una asociación civil sin fines de lucro ubicada en el distrito centro de la ciudad de Rosario, en la calle Martín Rodríguez 835. 
+                        Somos una asociación civil sin fines de lucro ubicada en el distrito centro de la ciudad de Rosario. 
                     </p>
                     <p class="section-text text-highlight">
                         Nuestro principal objetivo es congregar a los inmigrantes valencianos y sus descendientes para preservar y difundir la cultura, la lengua y las tradiciones valencianas.
@@ -400,6 +409,46 @@
                         </div>
                     </div>
                     
+                    <!-- Tarjeta 5: Taller de Pintura -->
+                    <div class="activity-card reveal-on-scroll border-blue">
+                        <div class="card-image-bg bg-gradient-blue">
+                            <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
+                            <span class="card-badge badge-blue">Plástica y Color</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Taller de Pintura</h3>
+                            <p class="card-text">
+                                Expresá tu creatividad sobre el lienzo. Un espacio para aprender técnicas de dibujo, acrílico y óleo inspirado en el gran arte valenciano.
+                            </p>
+                            <div class="card-discount card-discount-blue">
+                                <i class="fa-solid fa-tag"></i> <span>20% OFF en Librería Kroquis</span>
+                            </div>
+                            <button class="card-action-btn color-blue learn-more-activity" data-activity="pintura">
+                                Ver horarios y días <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tarjeta 6: Taller de Costura -->
+                    <div class="activity-card reveal-on-scroll border-purple">
+                        <div class="card-image-bg bg-gradient-purple">
+                            <div class="card-icon"><i class="fa-solid fa-scissors"></i></div>
+                            <span class="card-badge badge-purple">Diseño y Confección</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Taller de Costura</h3>
+                            <p class="card-text">
+                                Descubrí los secretos de la confección de prendas y costura tradicional. Ideal para recrear indumentarias festivas y proyectos propios.
+                            </p>
+                            <div class="card-discount card-discount-purple">
+                                <i class="fa-solid fa-tag"></i> <span>20% OFF en Tienda Rosario Botón</span>
+                            </div>
+                            <button class="card-action-btn color-purple learn-more-activity" data-activity="costura">
+                                Ver horarios y días <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
         </section>
@@ -518,6 +567,8 @@
                                     <option value="asociarse">Quiero Asociarme</option>
                                     <option value="talleres">Talleres y Clases</option>
                                     <option value="eventos">Eventos y Gastronomía</option>
+                                    <option value="pintura">Taller de Pintura</option>
+                                    <option value="costura">Taller de Costura</option>
                                     <option value="consulta">Consulta General</option>
                                 </select>
                                 <label for="form-interest" class="select-label">¿Qué te interesa?</label>
@@ -712,6 +763,26 @@
                                 <p>Actividades festivas, construcción de monumentos y juventud.</p>
                             </div>
                         </label>
+                        
+                        <!-- Taller de Pintura -->
+                        <label class="interest-checkbox-card">
+                            <input type="checkbox" name="interests" value="pintura">
+                            <div class="checkbox-card-content">
+                                <div class="checkbox-icon icon-blue"><i class="fa-solid fa-palette"></i></div>
+                                <h5>Taller de Pintura</h5>
+                                <p>Clases de dibujo, acrílico y óleo con descuentos.</p>
+                            </div>
+                        </label>
+                        
+                        <!-- Taller de Costura -->
+                        <label class="interest-checkbox-card">
+                            <input type="checkbox" name="interests" value="costura">
+                            <div class="checkbox-card-content">
+                                <div class="checkbox-icon icon-purple"><i class="fa-solid fa-scissors"></i></div>
+                                <h5>Taller de Costura</h5>
+                                <p>Corte, confección y costura tradicional con descuentos.</p>
+                            </div>
+                        </label>
                     </div>
                     
                     <div class="form-step-actions justify-between">
@@ -744,6 +815,31 @@
                         </button>
                         <button type="submit" class="btn btn-primary">
                             <span>Enviar Solicitud</span> <i class="fa-solid fa-circle-check btn-icon-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PASO 4: EXITO / BENEFICIOS -->
+                <div class="form-step" data-step-pane="4">
+                    <div class="text-center py-4">
+                        <div class="confirm-icon-wrapper success-color"><i class="fa-solid fa-gift"></i></div>
+                        <h4 id="success-title">¡Pre-inscripción Recibida!</h4>
+                        <p class="max-w-400 mx-auto text-muted mb-4" id="success-message">
+                            Gracias, tu solicitud fue enviada con éxito.
+                        </p>
+                        
+                        <!-- Contenedor dinámico de códigos de descuento -->
+                        <div id="promo-codes-container" class="promo-codes-wrapper" style="display: none;">
+                            <p class="promo-codes-subtitle">Tus códigos de descuento activos:</p>
+                            <div id="promo-codes-list">
+                                <!-- Inyectado dinámicamente con JS -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-step-actions justify-center">
+                        <button type="button" class="btn btn-primary" id="btn-success-close">
+                            <span>Finalizar y Cerrar</span>
                         </button>
                     </div>
                 </div>

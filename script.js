@@ -11,12 +11,40 @@ document.addEventListener('DOMContentLoaded', () => {
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('section');
 
+    const promoBanner = document.getElementById('promo-banner');
+
+    const adjustLayout = () => {
+        const bannerHeight = promoBanner ? promoBanner.offsetHeight : 0;
+        const headerHeight = header ? header.offsetHeight : 0;
+        
+        const hero = document.getElementById('hero');
+        if (hero) {
+            const requiredPadding = bannerHeight + headerHeight + 20;
+            hero.style.paddingTop = `${Math.max(140, requiredPadding)}px`;
+        }
+        
+        handleScroll();
+    };
+
     const handleScroll = () => {
+        const bannerHeight = promoBanner ? promoBanner.offsetHeight : 0;
+
         // Toggle header glass class on scroll
         if (window.scrollY > 50) {
             header.classList.add('header-glass');
         } else {
             header.classList.remove('header-glass');
+        }
+
+        // Parallax scroll for the promo banner and fixed header position
+        if (promoBanner) {
+            if (window.scrollY < bannerHeight) {
+                header.style.top = `${bannerHeight - window.scrollY}px`;
+                promoBanner.style.transform = `translateY(-${window.scrollY}px)`;
+            } else {
+                header.style.top = '0';
+                promoBanner.style.transform = `translateY(-${bannerHeight}px)`;
+            }
         }
 
         // Active navigation link tracking
@@ -38,7 +66,11 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     window.addEventListener('scroll', handleScroll);
-    handleScroll(); // Initial run on load
+    window.addEventListener('resize', adjustLayout);
+    
+    // Initial run on load & after render
+    adjustLayout();
+    setTimeout(adjustLayout, 150);
 
     /* ==========================================================================
        MOBILE RESPONSIVE NAV MENU
@@ -267,6 +299,54 @@ document.addEventListener('DOMContentLoaded', () => {
                     </ul>
                 </div>
             `
+        },
+        pintura: {
+            title: "Taller de Pintura y Expresión Plástica",
+            content: `
+                <div class="activity-detail-meta">
+                    <div class="meta-item"><i class="fa-solid fa-calendar-days"></i> Miércoles y Viernes</div>
+                    <div class="meta-item"><i class="fa-solid fa-clock"></i> 17:00 a 19:00 hs</div>
+                    <div class="meta-item"><i class="fa-solid fa-palette"></i> Todo Público</div>
+                </div>
+                <p class="section-text">
+                    Descubrí el maravilloso mundo del color y la forma en nuestro taller de artes plásticas. Clases dinámicas pensadas para todos los niveles, desde principiantes hasta avanzados, donde aprenderás técnicas de dibujo, acrílico, acuarela y óleo.
+                </p>
+                <p class="section-text">
+                    Nos inspiramos en las obras de grandes referentes artísticos valencianos, como el maestro de la luz <strong>Joaquín Sorolla</strong>, para aprender a capturar el brillo, las texturas y el color del Mediterráneo.
+                </p>
+                <div class="activity-modal-body-list">
+                    <strong>Beneficios exclusivos:</strong>
+                    <ul>
+                        <li><i class="fa-solid fa-circle-check text-blue mr-2"></i> <strong>20% de descuento</strong> en Librería Kroquis en materiales artísticos.</li>
+                        <li><i class="fa-solid fa-circle-check text-blue mr-2"></i> Exposición colectiva anual al finalizar el ciclo.</li>
+                        <li><i class="fa-solid fa-circle-check text-blue mr-2"></i> Materiales básicos incluidos para la primera clase de prueba.</li>
+                    </ul>
+                </div>
+            `
+        },
+        costura: {
+            title: "Taller de Costura y Confección Tradicional",
+            content: `
+                <div class="activity-detail-meta">
+                    <div class="meta-item"><i class="fa-solid fa-calendar-days"></i> Lunes y Jueves</div>
+                    <div class="meta-item"><i class="fa-solid fa-clock"></i> 16:00 a 18:00 hs</div>
+                    <div class="meta-item"><i class="fa-solid fa-scissors"></i> Cupos Limitados</div>
+                </div>
+                <p class="section-text">
+                    Sumergite en el arte del diseño textil en nuestro taller de costura. Diseñado para aprender el manejo de máquina de coser, moldería, corte, confección y terminaciones finas, tanto para proyectos modernos de moda urbana como costura tradicional.
+                </p>
+                <p class="section-text">
+                    Exploramos las ricas tradiciones textiles valencianas, incluyendo la indumentaria típica de fallera y trajes regionales, con sus encajes, brocados e intrincados detalles.
+                </p>
+                <div class="activity-modal-body-list">
+                    <strong>Beneficios exclusivos:</strong>
+                    <ul>
+                        <li><i class="fa-solid fa-circle-check text-purple mr-2"></i> <strong>20% de descuento</strong> en Tienda Rosario Botón en mercería y telas.</li>
+                        <li><i class="fa-solid fa-circle-check text-purple mr-2"></i> Máquinas de coser profesionales a disposición en nuestra sede.</li>
+                        <li><i class="fa-solid fa-circle-check text-purple mr-2"></i> Acompañamiento personalizado en el diseño de tus prendas.</li>
+                    </ul>
+                </div>
+            `
         }
     };
 
@@ -404,11 +484,88 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const name = document.getElementById('assoc-name').value;
         
-        // Simulating submission success
-        showToast("¡Solicitud enviada!", `Gracias ${name}, tu pre-inscripción se realizó correctamente. Nos contactaremos pronto.`);
-        closeAssociationModal();
-        assocForm.reset();
+        // Check selected interests
+        const selectedInterests = Array.from(assocForm.querySelectorAll('input[name="interests"]:checked')).map(el => el.value);
+        
+        const codes = [];
+        if (selectedInterests.includes('pintura')) {
+            codes.push({
+                code: "PINTURA20-KROQUIS",
+                shop: "Librería Kroquis",
+                discount: "20% OFF"
+            });
+        }
+        if (selectedInterests.includes('costura')) {
+            codes.push({
+                code: "COSTURA20-ROSARIO",
+                shop: "Tienda Rosario Botón",
+                discount: "20% OFF"
+            });
+        }
+        
+        // Update Success Message details
+        document.getElementById('success-message').innerHTML = `Gracias <strong>${name}</strong>, tu pre-inscripción se realizó correctamente. Nos contactaremos pronto para entregarte tu credencial digital.`;
+        
+        const promoCodesContainer = document.getElementById('promo-codes-container');
+        const promoCodesList = document.getElementById('promo-codes-list');
+        
+        if (codes.length > 0) {
+            // Render codes list
+            promoCodesList.innerHTML = codes.map(item => `
+                <div class="promo-code-card">
+                    <div class="promo-code-details">
+                        <span class="promo-code-label">${item.shop} (${item.discount})</span>
+                        <span class="promo-code-value">${item.code}</span>
+                    </div>
+                    <button type="button" class="btn-copy-code" data-code="${item.code}">
+                        Copiar Código
+                    </button>
+                </div>
+            `).join('');
+            
+            promoCodesContainer.style.display = 'block';
+            
+            // Add copy button listeners
+            promoCodesList.querySelectorAll('.btn-copy-code').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const code = btn.getAttribute('data-code');
+                    navigator.clipboard.writeText(code).then(() => {
+                        const originalText = btn.textContent;
+                        btn.textContent = '¡Copiado!';
+                        btn.classList.add('copied');
+                        showToast("Código Copiado", `Se copió el código ${code} al portapapeles.`);
+                        setTimeout(() => {
+                            btn.textContent = originalText;
+                            btn.classList.remove('copied');
+                        }, 2000);
+                    }).catch(err => {
+                        showToast("Error al copiar", "No se pudo copiar automáticamente.", "error");
+                    });
+                });
+            });
+        } else {
+            promoCodesContainer.style.display = 'none';
+        }
+        
+        // Navigate to success step
+        goToStep(4);
+        
+        // Show general toast notification
+        showToast("¡Solicitud enviada!", `Gracias ${name}, tu pre-inscripción se realizó correctamente.`);
     });
+    
+    // Success Close Button
+    const btnSuccessClose = document.getElementById('btn-success-close');
+    if (btnSuccessClose) {
+        btnSuccessClose.addEventListener('click', () => {
+            closeAssociationModal();
+            assocForm.reset();
+            // Reset to Step 1 for next open
+            setTimeout(() => {
+                goToStep(1);
+            }, 300);
+        });
+    }
 
     /* ==========================================================================
        CONTACT FORM SUBMISSION
