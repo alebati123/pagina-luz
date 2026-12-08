@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "centro-valenciano-rosario",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".git/**",
+      "**/.*"
+    ]
+  }
+}
